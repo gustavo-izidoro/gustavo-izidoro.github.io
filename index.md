@@ -6,12 +6,12 @@ title: About me
 <div class="profile-intro">
   <img class="profile-photo" src="{{ '/assets/images/gustavoizi.jpg' | relative_url }}" alt="minha foto">
   <h1>Gustavo Izidoro</h1>
-  <p class="profile-tagline">[Your field of study or professional focus] · [Your city or institution]</p>
+  <p class="profile-tagline">Técnico em automação · Toledo</p>
 </div>
 
-## Hello!
+## Bom dia, boa tarde, boa noite!
 
-I’m **[Your name]**, a [student/researcher/professional] interested in [your main interests]. I’m currently [what you are doing now] at [your university or organization].
+Meu nome é **Gustavo**, sou formado em automação, no [IFMG](https://www.ifmg.edu.br/portal), e tenho interesse em programação e software. Atualmente, sou estudante da [UTFPR](https://www.utfpr.edu.br/)), especificamente em sistemas para internet.
 
 ## Education
 
@@ -32,8 +32,6 @@ I enjoy working on [topics or projects]. Recently, I’ve been [project, activit
 
 ## Get in touch
 
-You can reach me at [your email address] or find me on [LinkedIn, GitHub, or another profile](https://example.com).
+Para fazer contato, me mande mensagem em gustavoh.b@yahoo.com
 
 ---
-
-*Replace the bracketed prompts with your details. Add your portrait as `assets/images/profile.jpg` (create the `images` folder if needed), or update the image path above.*
