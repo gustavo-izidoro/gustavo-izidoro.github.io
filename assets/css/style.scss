@@ -1,5 +1,4 @@
 ---
 ---
 
-@import "{{ site.theme }}";
-<img src="img/eduardo_pezutti.jpg" alt="Minha foto quando entrei na UTFPR">
+@import "{{ <img src="img/eduardo_pezutti.jpg" alt="Minha foto quando entrei na UTFPR"> }}";
