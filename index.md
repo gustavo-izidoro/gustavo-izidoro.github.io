@@ -4,8 +4,8 @@ title: About me
 ---
 
 <div class="profile-intro">
-  <img class="profile-photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Portrait of [Your name]">
-  <h1>[Your name]</h1>
+  <img class="profile-photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="minha foto">
+  <h1>[Gustavo Izidoro]</h1>
   <p class="profile-tagline">[Your field of study or professional focus] · [Your city or institution]</p>
 </div>
 
