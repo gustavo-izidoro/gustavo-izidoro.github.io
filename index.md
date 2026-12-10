@@ -9,7 +9,7 @@ title: About me
   <p class="profile-tagline">Técnico em automação · Toledo</p>
 </div>
 
-## Bom dia, boa tarde, boa noite!
+## Olá
 
 Meu nome é **Gustavo**, sou formado em automação, no [IFMG](https://www.ifmg.edu.br/portal), e tenho interesse em programação e software. Atualmente, sou estudante da [UTFPR](https://www.utfpr.edu.br/)), especificamente em sistemas para internet.
 
