@@ -4,7 +4,7 @@ title: About me
 ---
 
 <div class="profile-intro">
-  <img class="profile-photo" src="{{ '/assets/images/gustavoizi.jpg' | relative_url }}" alt="minha foto">
+  <img class="profile-photo" src="{{ '/assets/gustavoizi.jpg' | relative_url }}" alt="minha foto">
   <h1>Gustavo Izidoro</h1>
   <p class="profile-tagline">Técnico em automação · Toledo</p>
 </div>
